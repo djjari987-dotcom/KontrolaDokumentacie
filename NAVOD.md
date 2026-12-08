@@ -8,6 +8,8 @@ Program číta výkresy a textovú časť projektovej dokumentácie, hľadá v n
 2. Inštalátor nemá platený podpis vydavateľa, preto môže Windows zobraziť modré okno „Systém Windows ochránil váš počítač“. Pokračujte cez **Ďalšie informácie** a **Spustiť aj tak**, ale iba ak máte súbor z dôveryhodného miesta.
 3. Program je potom v ponuke Štart pod názvom Kontrola dokumentácie. Odinštalovať sa dá v nastaveniach systému Windows, projekty a poznámky pritom zostanú.
 
+Pri prvom spustení program ukáže podmienky používania. Bez súhlasu sa neotvorí. Neskôr ich nájdete v ponuke **Pomocník > Podmienky používania**.
+
 Na ďalší počítač stačí stiahnuť a spustiť ten istý inštalátor.
 
 Bez inštalácie funguje aj zložka programu: skopírujte ju celú a spustite `KontrolaDokumentacie.exe`.
