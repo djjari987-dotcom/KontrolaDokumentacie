@@ -10,6 +10,8 @@ Program číta výkresy a textovú časť projektovej dokumentácie, hľadá v n
 
 Pri prvom spustení program ukáže podmienky používania. Bez súhlasu sa neotvorí. Neskôr ich nájdete v ponuke **Pomocník > Podmienky používania**.
 
+Potom ukáže doplnkové programy, ktoré potrebuje na niektoré súbory, s tlačidlom **Nainštalovať**. Teraz je to ODA File Converter na výkresy DWG. Ak ho odložíte, program sa opýta pri ďalšom spustení, kým nezaškrtnete **Pri spustení programu sa už nepýtať**. Neskôr je okno v ponuke **Pomocník > Doplnkové programy**.
+
 Na ďalší počítač stačí stiahnuť a spustiť ten istý inštalátor.
 
 Bez inštalácie funguje aj zložka programu: skopírujte ju celú a spustite `KontrolaDokumentacie.exe`.
